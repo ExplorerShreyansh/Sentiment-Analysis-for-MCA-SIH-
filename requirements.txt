@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
+pymysql   # or psycopg2 for PostgreSQL
+transformers
+torch
+pandas
+bcrypt
+python-multipart
